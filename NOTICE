@@ -1,0 +1,10 @@
+Complementary Plane for Protein Interfaces
+Copyright 2026 Giovanni Marzioni
+
+This project contains portions adapted from the Zernike2D workflow:
+https://github.com/matmi8/Zernike2D
+
+The adapted portions are identified in the corresponding source files.
+
+Third-party components, attributions, and applicable license terms are
+described in THIRD_PARTY_NOTICES.md.
